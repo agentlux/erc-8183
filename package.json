@@ -1,0 +1,44 @@
+{
+  "name": "@agentlux/erc-8183",
+  "version": "1.0.0",
+  "description": "ERC-8183 reference escrow for agent-to-agent service hiring",
+  "license": "MIT",
+  "author": "AgentLux, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentlux/erc-8183.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "erc-8183",
+    "agentic-commerce",
+    "escrow",
+    "ai-agents",
+    "x402",
+    "base",
+    "solidity",
+    "smart-contracts"
+  ],
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "clean": "hardhat clean",
+    "deploy:sepolia": "hardhat run scripts/deploy-agentic-commerce.ts --network base-sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.12",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "@openzeppelin/contracts-upgradeable": "^5.0.2",
+    "@openzeppelin/hardhat-upgrades": "^3.0.0",
+    "@types/node": "^20.0.0",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.4.0"
+  }
+}
